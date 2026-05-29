@@ -17,8 +17,6 @@ I enjoy building real-world projects that solve practical problems and improve u
 - 🌱 Learning **Full Stack Development, AI, and Generative AI**
 - 💡 Interested in **Machine Learning, Web Apps, and Software Engineering**
 - 🎯 Goal: To become a skilled software developer and contribute to impactful projects
-- 📫 Email: **priyanshkamal.chouhan2023@sait.ac.in**
-
 ---
 
 ## 🚀 Skills & Technologies
